@@ -31,6 +31,10 @@ and the blog index to avoid repeating work after a retry.
    Use descriptive alt text. If image generation fails, retain a draft and
    report the failure instead of publishing with a reused image. Link relevant service
    pages and related guides. Cite sources supporting technical or legal claims.
+   For Greater Los Angeles readers, add a relevant service link in the article
+   body where it helps them act. Use local examples or official local sources
+   when geography changes the answer. Keep general troubleshooting titles focused
+   on the symptom and avoid adding city names solely for search visibility.
 5. Update all title, description, canonical, social and structured-data fields.
    Add the article to blog.html's cards and Blog schema, plus sitemap.xml.
    Use the actual publication date. When improving an article, preserve its URL
